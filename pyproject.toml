@@ -1,0 +1,19 @@
+[project]
+name = "surface-code-threshold"
+version = "0.1.0"
+description = "Circuit-level surface-code threshold estimation with Stim + PyMatching, and a qubit-footprint model."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "stim>=1.16",
+    "pymatching>=2.4",
+    "sinter>=1.16",
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[tool.uv]
+# Scripts in src/ are run directly; this is not an installable package.
+package = false
